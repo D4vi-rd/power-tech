@@ -78,16 +78,10 @@ body {
         transition: 300ms;
         
         &:hover {
-            background-color: var(--grey-hover);
-            transform: scale(1.03);
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
             
-            span {
-                color: var(--white);
-            }
-
-            p {
-                color: var(--white);
-            }
+            
         }
 
         span {
